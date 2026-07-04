@@ -1,0 +1,109 @@
+body{
+    background-color:#f5ece7;
+    margin:0;
+}
+#navbar{
+    background-color:#d4e9c4;
+    height:50px;
+    border-bottom:1px solid black;
+    display:flex;
+    align-items: center;
+    padding:0 40px;
+    gap:20px;
+}
+
+.head{
+    margin-right:auto;
+    color:rgb(70, 88, 60);
+}
+
+#navbar a{
+    text-decoration: none;
+    color: #656464;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+#navbar a:hover{
+    color:black;
+    text-shadow: #656464;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 80px;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1;
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-family: 'Georgia', serif;
+    font-size: 3rem;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    font-family: sans-serif;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 28px;
+    border-radius: 25px; 
+    font-family: sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 0.95rem;
+    
+}
+
+.btn-primary {
+    background-color: #3b5334; 
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #2c3e27;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #a0522d;
+    border: 1px solid #a0522d;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(160, 82, 45, 0.05);
+}
+
+.hero-image-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1); 
+}
